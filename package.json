@@ -1,0 +1,17 @@
+{
+    "name": "werewolf",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "description": "狼人杀 · 单人 AI 版",
+    "scripts": {
+        "start": "node server/server.js",
+        "test": "node test/rules.test.js && node test/extract.test.js && node test/ai.test.js && node test/speech.test.js",
+        "test:rules": "node test/rules.test.js",
+        "test:ai": "node test/ai.test.js",
+        "test:speech": "node test/speech.test.js",
+        "sim": "node test/sim.js",
+        "diag": "node test/diag.js",
+        "test:extract": "node test/extract.test.js"
+    }
+}
